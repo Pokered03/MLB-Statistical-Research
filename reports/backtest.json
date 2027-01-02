@@ -1,46 +1,46 @@
 {
   "n": 5086,
-  "brier": 0.24722478466043454,
+  "brier": 0.24722478462425979,
   "baseline_brier": 0.25,
   "accuracy": 0.5499410145497444,
-  "margin_mae": 3.5203452397742367,
-  "total_mae": 3.60180092468149,
-  "ece": 0.008050471823508569,
+  "margin_mae": 3.5203452403596547,
+  "total_mae": 3.6018009231629398,
+  "ece": 0.008050473269330422,
   "calibration_bins": [
     {
       "lower": 0.2,
       "n": 8,
-      "predicted": 0.27402840485457247,
+      "predicted": 0.27402842043372777,
       "observed": 0.75
     },
     {
       "lower": 0.3,
       "n": 78,
-      "predicted": 0.3689318847462964,
+      "predicted": 0.3689318992804365,
       "observed": 0.358974358974359
     },
     {
       "lower": 0.4,
       "n": 1315,
-      "predicted": 0.4687022641484178,
+      "predicted": 0.46870226974570584,
       "observed": 0.45931558935361216
     },
     {
       "lower": 0.5,
       "n": 3133,
-      "predicted": 0.5446810628467776,
+      "predicted": 0.54468106334622,
       "observed": 0.5406958187041174
     },
     {
       "lower": 0.6,
       "n": 524,
-      "predicted": 0.6314058938228152,
+      "predicted": 0.6314058894522133,
       "observed": 0.6183206106870229
     },
     {
       "lower": 0.7,
       "n": 28,
-      "predicted": 0.7383680109182501,
+      "predicted": 0.738368000540712,
       "observed": 0.5714285714285714
     }
   ],
@@ -54,16 +54,16 @@
   "test_through": "2026-10-28",
   "oos_games": 11315,
   "calibrator": {
-    "intercept": 0.11700906593878546,
-    "slope": 0.4006561838828619
+    "intercept": 0.1170090709698005,
+    "slope": 0.40065615687845224
   },
-  "margin_sd": 4.487076491818795,
-  "margin_q10": -5.578409964806684,
-  "margin_q90": 5.3621680965808265,
-  "total_q10": -5.264202685981039,
-  "total_q90": 6.014480709867265,
-  "baseline_margin_mae": 3.550142360573027,
-  "baseline_total_mae": 3.549812118713121,
+  "margin_sd": 4.487076487142264,
+  "margin_q10": -5.57840996480739,
+  "margin_q90": 5.3621680971663706,
+  "total_q10": -5.264202685980571,
+  "total_q90": 6.01448079572213,
+  "baseline_margin_mae": 3.550142360986999,
+  "baseline_total_mae": 3.5498121179608138,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -91,47 +91,47 @@
   },
   "early": {
     "n": 380,
-    "brier": 0.26034424229492953,
+    "brier": 0.26034424093809444,
     "baseline_brier": 0.25,
     "accuracy": 0.531578947368421,
-    "margin_mae": 3.6674787151549015,
-    "total_mae": 3.9965401337288053,
-    "ece": 0.080582457467136,
+    "margin_mae": 3.667478715259986,
+    "total_mae": 3.9965401336736885,
+    "ece": 0.08058245389324596,
     "calibration_bins": [
       {
         "lower": 0.2,
         "n": 8,
-        "predicted": 0.27402840485457247,
+        "predicted": 0.27402842043372777,
         "observed": 0.75
       },
       {
         "lower": 0.3,
         "n": 18,
-        "predicted": 0.36031850329117593,
+        "predicted": 0.36031851515417795,
         "observed": 0.3333333333333333
       },
       {
         "lower": 0.4,
         "n": 92,
-        "predicted": 0.44665748818980805,
+        "predicted": 0.44665749494614443,
         "observed": 0.5217391304347826
       },
       {
         "lower": 0.5,
         "n": 140,
-        "predicted": 0.5486277164072078,
+        "predicted": 0.5486277164296915,
         "observed": 0.5714285714285714
       },
       {
         "lower": 0.6,
         "n": 100,
-        "predicted": 0.6387817792957542,
+        "predicted": 0.63878177351153,
         "observed": 0.52
       },
       {
         "lower": 0.7,
         "n": 22,
-        "predicted": 0.7431826953637778,
+        "predicted": 0.7431826842807816,
         "observed": 0.5454545454545454
       }
     ],
@@ -139,45 +139,45 @@
   },
   "late": {
     "n": 4706,
-    "brier": 0.24616541494069213,
+    "brier": 0.24616541501115793,
     "baseline_brier": 0.25,
     "accuracy": 0.5514237144071398,
-    "margin_mae": 3.508464508655526,
-    "total_mae": 3.569926530410776,
-    "ece": 0.00861997589646206,
+    "margin_mae": 3.50846450927973,
+    "total_mae": 3.5699265287740563,
+    "ece": 0.008619978209596948,
     "calibration_bins": [
       {
         "lower": 0.3,
         "n": 60,
-        "predicted": 0.37151589918283257,
+        "predicted": 0.371515914518314,
         "observed": 0.36666666666666664
       },
       {
         "lower": 0.4,
         "n": 1223,
-        "predicted": 0.4703605792655004,
+        "predicted": 0.47036058477559917,
         "observed": 0.45461978740801307
       },
       {
         "lower": 0.5,
         "n": 2993,
-        "predicted": 0.5444964549288157,
+        "predicted": 0.5444964554505682,
         "observed": 0.5392582692950217
       },
       {
         "lower": 0.6,
         "n": 424,
-        "predicted": 0.629666298192405,
+        "predicted": 0.6296662941552047,
         "observed": 0.6415094339622641
       },
       {
         "lower": 0.7,
         "n": 6,
-        "predicted": 0.7207141679513155,
+        "predicted": 0.7207141601604553,
         "observed": 0.6666666666666666
       }
     ],
     "margin_interval_80_coverage": null
   },
-  "generated_at": "2027-01-01T18:24:29.824716+00:00"
+  "generated_at": "2027-01-02T16:59:59.503818+00:00"
 }
